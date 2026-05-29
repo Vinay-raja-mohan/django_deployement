@@ -1,1 +1,1 @@
-web : gunicorn django_deployement.wsgi
+web : gunicorn django_deployment.wsgi
